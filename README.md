@@ -12,6 +12,8 @@ This is an independently implemented **v0.2.1 developer preview**, inspired by t
 
 Revision saves are serialized and ordered monotonically, including rapid saves within one millisecond.
 
+![From recording to reviewed skill: record a chosen screen or window, collect timestamped evidence, draft steps, review and approve every step, then export SKILL.md, workflow.json and a test checklist](docs/skillforge-flow.svg)
+
 ## New in 0.2
 
 - Review WebM/MP4 recordings locally, pause/seek and save timestamped JPEG frames.
