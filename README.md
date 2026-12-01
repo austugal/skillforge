@@ -1,3 +1,5 @@
+![SkillForge: capture the work, keep the expertise, export a procedure an agent can use. Local-first desktop workflow recorder and skill studio, developer preview.](docs/skillforge-banner.svg)
+
 # SkillForge
 
 **Capture the work. Keep the expertise. Export a procedure an agent can use.**
